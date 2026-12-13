@@ -1,0 +1,501 @@
+route_id,origin,destination,distance_nm,transit_days,transshipments,route_type,base_freight_usd
+R001,Chennai,Rotterdam,8650,24,1,Standard,1850.0
+R002,Chennai,Rotterdam,9100,27,2,Alternative,1720.0
+R003,Chennai,Rotterdam,8950,26,1,Alternative,1780.0
+R004,Chennai,Hamburg,8800,25,1,Standard,1900.0
+R005,Mumbai,Hamburg,7940,22,1,Standard,1800.0
+R006,Mumbai,Hamburg,8350,25,2,Alternative,1680.0
+R007,Mumbai,Rotterdam,7600,21,1,Standard,1750.0
+R008,Mumbai,Rotterdam,8050,24,2,Alternative,1640.0
+R009,Singapore,Rotterdam,8400,23,1,Standard,1600.0
+R010,Singapore,Hamburg,8600,24,1,Standard,1650.0
+R011,Singapore,Hamburg,8850,25,2,Alternative,1540.0
+R012,Singapore,Rotterdam,8700,25,2,Alternative,1510.0
+R013,Singapore,Antwerp,8450,23,1,Standard,1620.0
+R014,Singapore,Antwerp,8900,26,2,Alternative,1520.0
+R015,Chennai,Antwerp,8700,24,1,Standard,1870.0
+R016,Chennai,Antwerp,9150,27,2,Alternative,1740.0
+R017,Mumbai,Antwerp,7700,21,1,Standard,1770.0
+R018,Mumbai,Antwerp,8100,24,2,Alternative,1660.0
+R019,Colombo,Rotterdam,8100,22,1,Standard,1720.0
+R020,Colombo,Rotterdam,8500,25,2,Alternative,1600.0
+R021,Colombo,Hamburg,8250,23,1,Standard,1760.0
+R022,Colombo,Hamburg,8650,26,2,Alternative,1630.0
+R023,Colombo,Antwerp,8150,22,1,Standard,1730.0
+R024,Colombo,Antwerp,8550,25,2,Alternative,1610.0
+R025,Tuticorin,Rotterdam,8500,24,1,Standard,1780.0
+R026,Tuticorin,Rotterdam,8900,27,2,Alternative,1660.0
+R027,Tuticorin,Hamburg,8650,25,1,Standard,1820.0
+R028,Tuticorin,Hamburg,9050,28,2,Alternative,1700.0
+R029,Kolkata,Rotterdam,9200,27,1,Standard,1950.0
+R030,Kolkata,Rotterdam,9600,30,2,Alternative,1810.0
+R031,Kolkata,Hamburg,9350,28,1,Standard,1990.0
+R032,Kolkata,Hamburg,9750,31,2,Alternative,1840.0
+R033,Nhava Sheva,Rotterdam,7650,21,1,Standard,1730.0
+R034,Nhava Sheva,Rotterdam,8100,24,2,Alternative,1630.0
+R035,Nhava Sheva,Hamburg,7990,22,1,Standard,1780.0
+R036,Nhava Sheva,Hamburg,8400,25,2,Alternative,1670.0
+R037,Nhava Sheva,Antwerp,7750,21,1,Standard,1750.0
+R038,Nhava Sheva,Antwerp,8150,24,2,Alternative,1650.0
+R039,Chennai,Hamburg,9250,27,2,Alternative,1790.0
+R040,Chennai,Hamburg,9000,26,1,Alternative,1830.0
+R041,Mumbai,Hamburg,8100,23,1,Alternative,1740.0
+R042,Mumbai,Rotterdam,7850,22,1,Alternative,1700.0
+R043,Singapore,Rotterdam,8550,24,1,Alternative,1580.0
+R044,Singapore,Hamburg,8750,25,1,Alternative,1620.0
+R045,Singapore,Antwerp,8650,24,1,Alternative,1570.0
+R046,Colombo,Rotterdam,8300,23,1,Alternative,1670.0
+R047,Colombo,Hamburg,8450,24,1,Alternative,1690.0
+R048,Tuticorin,Antwerp,8550,24,1,Standard,1790.0
+R049,Kolkata,Antwerp,9300,28,1,Standard,1970.0
+R050,Nhava Sheva,Rotterdam,7900,23,1,Alternative,1690.0
+R051,Busan,Antwerp,12172,33,1,Standard,2540.0
+R052,Busan,Antwerp,12529,33,1,Alternative,2540.0
+R053,Busan,Antwerp,13147,37,2,Alternative,2580.0
+R054,Busan,Genoa,10081,28,1,Standard,2150.0
+R055,Busan,Genoa,10514,28,1,Alternative,2180.0
+R056,Busan,Genoa,11004,30,2,Alternative,2120.0
+R057,Busan,Gothenburg,12897,35,1,Standard,2800.0
+R058,Busan,Gothenburg,13249,36,1,Alternative,2770.0
+R059,Busan,Gothenburg,13891,39,2,Alternative,2750.0
+R060,Busan,Le Havre,11879,31,1,Standard,2470.0
+R061,Busan,Le Havre,12483,34,1,Alternative,2590.0
+R062,Busan,Le Havre,12757,35,2,Alternative,2550.0
+R063,Busan,London Gateway,12105,32,1,Standard,2630.0
+R064,Busan,London Gateway,12525,34,1,Alternative,2510.0
+R065,Busan,London Gateway,12784,36,2,Alternative,2510.0
+R066,Busan,Marseille,10264,27,1,Standard,2170.0
+R067,Busan,Marseille,10691,28,1,Alternative,2170.0
+R068,Busan,Marseille,11111,30,2,Alternative,2210.0
+R069,Busan,Piraeus,8986,24,1,Standard,1940.0
+R070,Busan,Piraeus,9391,25,1,Alternative,1940.0
+R071,Busan,Piraeus,9803,28,2,Alternative,1930.0
+R072,Busan,Rotterdam,12213,32,1,Standard,2630.0
+R073,Busan,Rotterdam,12801,34,1,Alternative,2620.0
+R074,Busan,Southampton,12137,33,1,Standard,2610.0
+R075,Busan,Southampton,12486,33,1,Alternative,2550.0
+R076,Busan,Southampton,12744,35,2,Alternative,2550.0
+R077,Busan,Trieste,9895,27,1,Standard,2070.0
+R078,Busan,Trieste,10147,28,1,Alternative,2090.0
+R079,Busan,Trieste,10494,29,2,Alternative,2070.0
+R080,Busan,Zeebrugge,12218,32,1,Standard,2680.0
+R081,Busan,Zeebrugge,12578,34,1,Alternative,2650.0
+R082,Busan,Zeebrugge,13206,37,2,Alternative,2600.0
+R083,Chennai,Felixstowe,8666,24,1,Standard,1810.0
+R084,Chennai,Felixstowe,8978,23,1,Alternative,1860.0
+R085,Chennai,Gioia Tauro,5923,16,1,Standard,1230.0
+R086,Chennai,Gioia Tauro,6008,16,1,Alternative,1200.0
+R087,Chennai,Gioia Tauro,6180,17,2,Alternative,1250.0
+R088,Chennai,Koper,6295,17,1,Standard,1360.0
+R089,Chennai,Koper,6451,17,1,Alternative,1360.0
+R090,Chennai,Lisbon,7564,21,1,Standard,1610.0
+R091,Chennai,Lisbon,7652,21,1,Alternative,1610.0
+R092,Chennai,Lisbon,8020,22,2,Alternative,1620.0
+R093,Chennai,London Gateway,8561,23,1,Standard,1810.0
+R094,Chennai,London Gateway,8748,24,1,Alternative,1820.0
+R095,Chennai,London Gateway,9341,26,2,Alternative,1800.0
+R096,Chennai,Marseille,6642,18,1,Standard,1440.0
+R097,Chennai,Marseille,6961,19,1,Alternative,1420.0
+R098,Chennai,Sines,7470,19,1,Standard,1570.0
+R099,Chennai,Sines,7781,21,1,Alternative,1560.0
+R100,Chennai,Sines,7891,22,2,Alternative,1550.0
+R101,Chennai,Valencia,6877,19,1,Standard,1430.0
+R102,Chennai,Valencia,7143,18,1,Alternative,1480.0
+R103,Chennai,Valencia,7500,22,2,Alternative,1500.0
+R104,Chennai,Zeebrugge,8660,23,1,Standard,1830.0
+R105,Chennai,Zeebrugge,8970,24,1,Alternative,1820.0
+R106,Chennai,Zeebrugge,9213,25,2,Alternative,1860.0
+R107,Chittagong,Algeciras,8057,21,1,Standard,1700.0
+R108,Chittagong,Algeciras,8387,23,1,Alternative,1720.0
+R109,Chittagong,Algeciras,8546,24,2,Alternative,1710.0
+R110,Chittagong,Felixstowe,9567,26,1,Standard,1990.0
+R111,Chittagong,Felixstowe,9923,27,1,Alternative,2060.0
+R112,Chittagong,Felixstowe,10249,29,2,Alternative,2040.0
+R113,Chittagong,Hamburg,9899,26,1,Standard,2130.0
+R114,Chittagong,Hamburg,10106,27,1,Alternative,2140.0
+R115,Chittagong,Istanbul Ambarli,6335,17,1,Standard,1360.0
+R116,Chittagong,Istanbul Ambarli,6590,18,1,Alternative,1400.0
+R117,Chittagong,Istanbul Ambarli,6693,20,2,Alternative,1330.0
+R118,Chittagong,Zeebrugge,9513,25,1,Standard,2090.0
+R119,Chittagong,Zeebrugge,9925,27,1,Alternative,2090.0
+R120,Chittagong,Zeebrugge,10309,29,2,Alternative,2010.0
+R121,Colombo,Marseille,6677,18,1,Standard,1420.0
+R122,Colombo,Marseille,6825,18,1,Alternative,1430.0
+R123,Colombo,Marseille,7162,21,2,Alternative,1380.0
+R124,Colombo,Trieste,6350,17,1,Standard,1380.0
+R125,Colombo,Trieste,6478,17,1,Alternative,1310.0
+R126,Colombo,Trieste,6899,20,2,Alternative,1380.0
+R127,Ho Chi Minh City,Gothenburg,11489,30,1,Standard,2450.0
+R128,Ho Chi Minh City,Gothenburg,11895,31,1,Alternative,2410.0
+R129,Ho Chi Minh City,Gothenburg,12215,33,2,Alternative,2370.0
+R130,Ho Chi Minh City,Valencia,9091,25,1,Standard,1920.0
+R131,Ho Chi Minh City,Valencia,9420,25,1,Alternative,1980.0
+R132,Ho Chi Minh City,Valencia,9923,27,2,Alternative,2010.0
+R133,Hong Kong,Algeciras,9707,26,1,Standard,2080.0
+R134,Hong Kong,Algeciras,10018,27,1,Alternative,2040.0
+R135,Hong Kong,Hamburg,11563,31,1,Standard,2510.0
+R136,Hong Kong,Hamburg,11833,32,1,Alternative,2400.0
+R137,Hong Kong,Hamburg,12625,35,2,Alternative,2530.0
+R138,Hong Kong,Koper,8882,23,1,Standard,1870.0
+R139,Hong Kong,Koper,9238,25,1,Alternative,1940.0
+R140,Hong Kong,Koper,9426,26,2,Alternative,1900.0
+R141,Hong Kong,La Spezia,9063,25,1,Standard,1900.0
+R142,Hong Kong,La Spezia,9317,25,1,Alternative,1940.0
+R143,Hong Kong,La Spezia,9768,27,2,Alternative,1950.0
+R144,Hong Kong,Lisbon,10083,27,1,Standard,2140.0
+R145,Hong Kong,Lisbon,10425,27,1,Alternative,2190.0
+R146,Hong Kong,Piraeus,7977,22,1,Standard,1710.0
+R147,Hong Kong,Piraeus,8379,23,1,Alternative,1730.0
+R148,Hong Kong,Sines,10016,28,1,Standard,2080.0
+R149,Hong Kong,Sines,10483,28,1,Alternative,2180.0
+R150,Hong Kong,Sines,10905,31,2,Alternative,2120.0
+R151,Hong Kong,Southampton,11130,30,1,Standard,2400.0
+R152,Hong Kong,Southampton,11571,31,1,Alternative,2410.0
+R153,Hong Kong,Southampton,12108,34,2,Alternative,2420.0
+R154,Jakarta,Genoa,8913,25,1,Standard,1940.0
+R155,Jakarta,Genoa,9291,25,1,Alternative,1890.0
+R156,Jakarta,Genoa,9553,27,2,Alternative,1940.0
+R157,Jakarta,Gioia Tauro,8373,23,1,Standard,1770.0
+R158,Jakarta,Gioia Tauro,8521,24,1,Alternative,1810.0
+R159,Jakarta,Gothenburg,11743,31,1,Standard,2550.0
+R160,Jakarta,Gothenburg,12301,32,1,Alternative,2520.0
+R161,Jakarta,Gothenburg,12760,36,2,Alternative,2600.0
+R162,Jakarta,Le Havre,10848,29,1,Standard,2250.0
+R163,Jakarta,Le Havre,11058,29,1,Alternative,2240.0
+R164,Jakarta,Le Havre,11449,33,2,Alternative,2220.0
+R165,Jakarta,Lisbon,9904,27,1,Standard,2130.0
+R166,Jakarta,Lisbon,10439,28,1,Alternative,2110.0
+R167,Jakarta,Lisbon,10824,30,2,Alternative,2100.0
+R168,Jakarta,London Gateway,10963,30,1,Standard,2290.0
+R169,Jakarta,London Gateway,11485,31,1,Alternative,2420.0
+R170,Jakarta,London Gateway,12034,33,2,Alternative,2430.0
+R171,Jakarta,Sines,9925,26,1,Standard,2090.0
+R172,Jakarta,Sines,10205,28,1,Alternative,2160.0
+R173,Jakarta,Sines,10874,31,2,Alternative,2150.0
+R174,Jebel Ali,Bremerhaven,7268,19,1,Standard,1510.0
+R175,Jebel Ali,Bremerhaven,7483,21,1,Alternative,1550.0
+R176,Jebel Ali,Felixstowe,7010,19,1,Standard,1510.0
+R177,Jebel Ali,Felixstowe,7166,20,1,Alternative,1460.0
+R178,Jebel Ali,Gdansk,7677,21,1,Standard,1680.0
+R179,Jebel Ali,Gdansk,7864,21,1,Alternative,1570.0
+R180,Jebel Ali,Genoa,4877,14,1,Standard,1030.0
+R181,Jebel Ali,Genoa,4986,13,1,Alternative,1040.0
+R182,Jebel Ali,Genoa,5131,15,2,Alternative,1040.0
+R183,Jebel Ali,Istanbul Ambarli,3836,11,1,Standard,830.0
+R184,Jebel Ali,Istanbul Ambarli,3987,11,1,Alternative,820.0
+R185,Jebel Ali,London Gateway,6984,18,1,Standard,1510.0
+R186,Jebel Ali,London Gateway,7146,19,1,Alternative,1470.0
+R187,Jebel Ali,London Gateway,7526,22,2,Alternative,1530.0
+R188,Jebel Ali,Rotterdam,7034,19,1,Standard,1480.0
+R189,Jebel Ali,Rotterdam,7318,20,1,Alternative,1530.0
+R190,Jebel Ali,Rotterdam,7735,22,2,Alternative,1560.0
+R191,Jebel Ali,Southampton,6901,19,1,Standard,1460.0
+R192,Jebel Ali,Southampton,7014,19,1,Alternative,1410.0
+R193,Jebel Ali,Southampton,7556,21,2,Alternative,1520.0
+R194,Jebel Ali,Trieste,4698,12,1,Standard,990.0
+R195,Jebel Ali,Trieste,4832,13,1,Alternative,980.0
+R196,Jebel Ali,Trieste,4992,14,2,Alternative,1020.0
+R197,Jebel Ali,Valencia,5351,14,1,Standard,1110.0
+R198,Jebel Ali,Valencia,5542,15,1,Alternative,1170.0
+R199,Jebel Ali,Valencia,5728,16,2,Alternative,1110.0
+R200,Karachi,Gothenburg,8469,23,1,Standard,1810.0
+R201,Karachi,Gothenburg,8707,23,1,Alternative,1740.0
+R202,Karachi,Gothenburg,9227,26,2,Alternative,1870.0
+R203,Karachi,Hamburg,8032,22,1,Standard,1730.0
+R204,Karachi,Hamburg,8438,23,1,Alternative,1780.0
+R205,Karachi,Hamburg,8715,25,2,Alternative,1700.0
+R206,Karachi,Istanbul Ambarli,4569,12,1,Standard,980.0
+R207,Karachi,Istanbul Ambarli,4704,13,1,Alternative,940.0
+R208,Karachi,Istanbul Ambarli,4881,14,2,Alternative,980.0
+R209,Karachi,Koper,5412,14,1,Standard,1140.0
+R210,Karachi,Koper,5573,15,1,Alternative,1160.0
+R211,Karachi,Koper,5723,17,2,Alternative,1100.0
+R212,Karachi,La Spezia,5533,15,1,Standard,1150.0
+R213,Karachi,La Spezia,5746,16,1,Alternative,1190.0
+R214,Karachi,La Spezia,5954,17,2,Alternative,1200.0
+R215,Karachi,London Gateway,7676,20,1,Standard,1660.0
+R216,Karachi,London Gateway,7931,22,1,Alternative,1600.0
+R217,Karachi,London Gateway,8253,24,2,Alternative,1660.0
+R218,Karachi,Rotterdam,7762,20,1,Standard,1690.0
+R219,Karachi,Rotterdam,8104,22,1,Alternative,1630.0
+R220,Karachi,Rotterdam,8228,24,2,Alternative,1610.0
+R221,Kochi,Algeciras,6867,18,1,Standard,1470.0
+R222,Kochi,Algeciras,7090,19,1,Alternative,1440.0
+R223,Kochi,Algeciras,7231,20,2,Alternative,1460.0
+R224,Kochi,Felixstowe,8305,23,1,Standard,1770.0
+R225,Kochi,Felixstowe,8599,23,1,Alternative,1810.0
+R226,Kochi,Felixstowe,9000,25,2,Alternative,1750.0
+R227,Kochi,Gdansk,8977,25,1,Standard,1930.0
+R228,Kochi,Gdansk,9240,25,1,Alternative,1920.0
+R229,Kochi,Gdansk,9849,28,2,Alternative,1930.0
+R230,Kochi,Koper,6042,17,1,Standard,1250.0
+R231,Kochi,Koper,6141,17,1,Alternative,1270.0
+R232,Kochi,La Spezia,6132,17,1,Standard,1300.0
+R233,Kochi,La Spezia,6293,16,1,Alternative,1330.0
+R234,Kochi,Piraeus,5104,13,1,Standard,1070.0
+R235,Kochi,Piraeus,5281,14,1,Alternative,1100.0
+R236,Kochi,Piraeus,5597,16,2,Alternative,1100.0
+R237,Kolkata,Felixstowe,9285,24,1,Standard,1940.0
+R238,Kolkata,Felixstowe,9665,26,1,Alternative,2030.0
+R239,Kolkata,Felixstowe,10064,29,2,Alternative,2020.0
+R240,Kolkata,Gioia Tauro,6479,18,1,Standard,1370.0
+R241,Kolkata,Gioia Tauro,6786,18,1,Alternative,1380.0
+R242,Kolkata,Gioia Tauro,7080,20,2,Alternative,1410.0
+R243,Kolkata,La Spezia,7132,19,1,Standard,1510.0
+R244,Kolkata,La Spezia,7381,19,1,Alternative,1520.0
+R245,Kolkata,La Spezia,7608,21,2,Alternative,1500.0
+R246,Laem Chabang,Antwerp,10335,27,1,Standard,2230.0
+R247,Laem Chabang,Antwerp,10505,29,1,Alternative,2130.0
+R248,Laem Chabang,Antwerp,11088,30,2,Alternative,2250.0
+R249,Laem Chabang,Barcelona,8416,23,1,Standard,1840.0
+R250,Laem Chabang,Barcelona,8611,23,1,Alternative,1740.0
+R251,Laem Chabang,Barcelona,9223,27,2,Alternative,1800.0
+R252,Laem Chabang,Bremerhaven,10504,28,1,Standard,2290.0
+R253,Laem Chabang,Bremerhaven,11021,30,1,Alternative,2310.0
+R254,Laem Chabang,Genoa,8193,23,1,Standard,1720.0
+R255,Laem Chabang,Genoa,8296,23,1,Alternative,1730.0
+R256,Laem Chabang,Genoa,8805,26,2,Alternative,1800.0
+R257,Laem Chabang,La Spezia,8066,22,1,Standard,1750.0
+R258,Laem Chabang,La Spezia,8443,23,1,Alternative,1740.0
+R259,Laem Chabang,Marseille,8291,22,1,Standard,1720.0
+R260,Laem Chabang,Marseille,8600,23,1,Alternative,1760.0
+R261,Laem Chabang,Marseille,9103,26,2,Alternative,1770.0
+R262,Laem Chabang,Piraeus,7086,19,1,Standard,1540.0
+R263,Laem Chabang,Piraeus,7310,20,1,Alternative,1490.0
+R264,Laem Chabang,Piraeus,7525,21,2,Alternative,1450.0
+R265,Laem Chabang,Sines,9097,24,1,Standard,1980.0
+R266,Laem Chabang,Sines,9439,25,1,Alternative,1950.0
+R267,Laem Chabang,Sines,9827,27,2,Alternative,1920.0
+R268,Laem Chabang,Valencia,8572,22,1,Standard,1840.0
+R269,Laem Chabang,Valencia,8976,24,1,Alternative,1850.0
+R270,Laem Chabang,Valencia,9208,26,2,Alternative,1820.0
+R271,Mumbai,Gioia Tauro,5270,13,1,Standard,1160.0
+R272,Mumbai,Gioia Tauro,5452,14,1,Alternative,1100.0
+R273,Mumbai,La Spezia,5899,16,1,Standard,1230.0
+R274,Mumbai,La Spezia,6025,16,1,Alternative,1220.0
+R275,Mumbai,La Spezia,6159,18,2,Alternative,1240.0
+R276,Mumbai,London Gateway,7987,22,1,Standard,1690.0
+R277,Mumbai,London Gateway,8238,21,1,Alternative,1680.0
+R278,Mumbai,Valencia,6347,16,1,Standard,1320.0
+R279,Mumbai,Valencia,6479,17,1,Alternative,1370.0
+R280,Mumbai,Valencia,6831,20,2,Alternative,1350.0
+R281,Mundra,Bremerhaven,8110,22,1,Standard,1710.0
+R282,Mundra,Bremerhaven,8482,22,1,Alternative,1720.0
+R283,Mundra,Bremerhaven,8908,25,2,Alternative,1800.0
+R284,Mundra,Felixstowe,7872,22,1,Standard,1720.0
+R285,Mundra,Felixstowe,8215,22,1,Alternative,1740.0
+R286,Mundra,Genoa,5756,15,1,Standard,1250.0
+R287,Mundra,Genoa,5920,15,1,Alternative,1240.0
+R288,Mundra,Gothenburg,8549,23,1,Standard,1820.0
+R289,Mundra,Gothenburg,8801,23,1,Alternative,1800.0
+R290,Mundra,Istanbul Ambarli,4712,13,1,Standard,1010.0
+R291,Mundra,Istanbul Ambarli,4857,12,1,Alternative,1010.0
+R292,Mundra,Istanbul Ambarli,5169,16,2,Alternative,1010.0
+R293,Mundra,Le Havre,7649,21,1,Standard,1650.0
+R294,Mundra,Le Havre,7866,21,1,Alternative,1570.0
+R295,Mundra,Le Havre,8124,24,2,Alternative,1570.0
+R296,Mundra,London Gateway,7792,20,1,Standard,1620.0
+R297,Mundra,London Gateway,8180,23,1,Alternative,1710.0
+R298,Mundra,London Gateway,8226,24,2,Alternative,1650.0
+R299,Mundra,Rotterdam,7981,22,1,Standard,1740.0
+R300,Mundra,Rotterdam,8168,22,1,Alternative,1690.0
+R301,Mundra,Rotterdam,8339,23,2,Alternative,1660.0
+R302,Mundra,Southampton,7787,20,1,Standard,1640.0
+R303,Mundra,Southampton,8044,22,1,Alternative,1630.0
+R304,Mundra,Southampton,8124,22,2,Alternative,1620.0
+R305,Mundra,Valencia,6212,16,1,Standard,1340.0
+R306,Mundra,Valencia,6421,18,1,Alternative,1340.0
+R307,Mundra,Valencia,6628,20,2,Alternative,1340.0
+R308,Nhava Sheva,Gdansk,8761,24,1,Standard,1860.0
+R309,Nhava Sheva,Gdansk,8943,24,1,Alternative,1860.0
+R310,Nhava Sheva,Gdansk,9373,26,2,Alternative,1820.0
+R311,Nhava Sheva,Gothenburg,8740,24,1,Standard,1830.0
+R312,Nhava Sheva,Gothenburg,9126,24,1,Alternative,1830.0
+R313,Nhava Sheva,Lisbon,6993,20,1,Standard,1460.0
+R314,Nhava Sheva,Lisbon,7203,19,1,Alternative,1450.0
+R315,Nhava Sheva,Lisbon,7326,21,2,Alternative,1440.0
+R316,Nhava Sheva,Naples,5510,15,1,Standard,1150.0
+R317,Nhava Sheva,Naples,5704,16,1,Alternative,1170.0
+R318,Nhava Sheva,Naples,5787,17,2,Alternative,1120.0
+R319,Nhava Sheva,Piraeus,4844,13,1,Standard,1030.0
+R320,Nhava Sheva,Piraeus,4992,14,1,Alternative,1050.0
+R321,Nhava Sheva,Piraeus,5173,15,2,Alternative,1030.0
+R322,Nhava Sheva,Trieste,5740,16,1,Standard,1210.0
+R323,Nhava Sheva,Trieste,5877,16,1,Alternative,1200.0
+R324,Nhava Sheva,Trieste,6124,18,2,Alternative,1190.0
+R325,Ningbo,La Spezia,9482,26,1,Standard,1980.0
+R326,Ningbo,La Spezia,9932,27,1,Alternative,2080.0
+R327,Ningbo,La Spezia,10204,28,2,Alternative,2060.0
+R328,Ningbo,Le Havre,11434,30,1,Standard,2460.0
+R329,Ningbo,Le Havre,11872,32,1,Alternative,2420.0
+R330,Ningbo,Le Havre,12451,35,2,Alternative,2540.0
+R331,Ningbo,Marseille,9786,26,1,Standard,2070.0
+R332,Ningbo,Marseille,9994,26,1,Alternative,2110.0
+R333,Ningbo,Naples,9203,25,1,Standard,1940.0
+R334,Ningbo,Naples,9393,25,1,Alternative,1920.0
+R335,Ningbo,Naples,9830,27,2,Alternative,1890.0
+R336,Ningbo,Piraeus,8562,23,1,Standard,1840.0
+R337,Ningbo,Piraeus,8818,23,1,Alternative,1770.0
+R338,Ningbo,Piraeus,8976,26,2,Alternative,1750.0
+R339,Ningbo,Trieste,9347,25,1,Standard,2000.0
+R340,Ningbo,Trieste,9821,26,1,Alternative,2030.0
+R341,Ningbo,Trieste,10010,28,2,Alternative,2010.0
+R342,Port Klang,Antwerp,10526,29,1,Standard,2260.0
+R343,Port Klang,Antwerp,10736,30,1,Alternative,2240.0
+R344,Port Klang,Antwerp,11194,31,2,Alternative,2280.0
+R345,Port Klang,Bremerhaven,10734,28,1,Standard,2330.0
+R346,Port Klang,Bremerhaven,11133,30,1,Alternative,2270.0
+R347,Port Klang,Bremerhaven,11386,32,2,Alternative,2320.0
+R348,Port Klang,Gdansk,11101,29,1,Standard,2350.0
+R349,Port Klang,Gdansk,11550,31,1,Alternative,2380.0
+R350,Port Klang,Gdansk,11818,33,2,Alternative,2390.0
+R351,Port Klang,Genoa,8267,23,1,Standard,1810.0
+R352,Port Klang,Genoa,8660,23,1,Alternative,1780.0
+R353,Port Klang,Genoa,8837,25,2,Alternative,1790.0
+R354,Port Klang,Gioia Tauro,7708,20,1,Standard,1690.0
+R355,Port Klang,Gioia Tauro,8058,22,1,Alternative,1660.0
+R356,Port Klang,Gioia Tauro,8247,24,2,Alternative,1610.0
+R357,Port Klang,Koper,8136,21,1,Standard,1710.0
+R358,Port Klang,Koper,8300,23,1,Alternative,1690.0
+R359,Port Klang,Piraeus,7227,19,1,Standard,1530.0
+R360,Port Klang,Piraeus,7550,20,1,Alternative,1580.0
+R361,Port Klang,Piraeus,7613,22,2,Alternative,1550.0
+R362,Salalah,Algeciras,5150,13,1,Standard,1110.0
+R363,Salalah,Algeciras,5270,14,1,Alternative,1090.0
+R364,Salalah,Antwerp,6604,18,1,Standard,1420.0
+R365,Salalah,Antwerp,6744,18,1,Alternative,1380.0
+R366,Salalah,Antwerp,7016,20,2,Alternative,1420.0
+R367,Salalah,Barcelona,4718,13,1,Standard,1010.0
+R368,Salalah,Barcelona,4956,13,1,Alternative,1050.0
+R369,Salalah,Genoa,4483,12,1,Standard,930.0
+R370,Salalah,Genoa,4532,12,1,Alternative,950.0
+R371,Salalah,Hamburg,6918,19,1,Standard,1450.0
+R372,Salalah,Hamburg,7105,18,1,Alternative,1430.0
+R373,Salalah,Hamburg,7548,22,2,Alternative,1510.0
+R374,Salalah,La Spezia,4421,12,1,Standard,940.0
+R375,Salalah,La Spezia,4547,13,1,Alternative,960.0
+R376,Salalah,La Spezia,4775,14,2,Alternative,920.0
+R377,Salalah,Le Havre,6303,16,1,Standard,1310.0
+R378,Salalah,Le Havre,6570,17,1,Alternative,1340.0
+R379,Salalah,Le Havre,6947,19,2,Alternative,1400.0
+R380,Salalah,Lisbon,5475,14,1,Standard,1170.0
+R381,Salalah,Lisbon,5594,14,1,Alternative,1180.0
+R382,Salalah,Lisbon,5906,16,2,Alternative,1150.0
+R383,Salalah,Rotterdam,6634,18,1,Standard,1420.0
+R384,Salalah,Rotterdam,6846,19,1,Alternative,1430.0
+R385,Salalah,Rotterdam,7080,21,2,Alternative,1400.0
+R386,Shanghai,Hamburg,12022,32,1,Standard,2520.0
+R387,Shanghai,Hamburg,12553,34,1,Alternative,2540.0
+R388,Shanghai,Piraeus,8552,23,1,Standard,1780.0
+R389,Shanghai,Piraeus,8790,23,1,Alternative,1820.0
+R390,Shanghai,Piraeus,9243,26,2,Alternative,1780.0
+R391,Shanghai,Rotterdam,11835,32,1,Standard,2540.0
+R392,Shanghai,Rotterdam,12013,33,1,Alternative,2470.0
+R393,Shanghai,Rotterdam,12851,36,2,Alternative,2500.0
+R394,Shanghai,Southampton,11511,31,1,Standard,2480.0
+R395,Shanghai,Southampton,12046,33,1,Alternative,2490.0
+R396,Shanghai,Zeebrugge,11742,32,1,Standard,2490.0
+R397,Shanghai,Zeebrugge,12035,33,1,Alternative,2470.0
+R398,Shanghai,Zeebrugge,12334,34,2,Alternative,2390.0
+R399,Shenzhen,Algeciras,9800,26,1,Standard,2130.0
+R400,Shenzhen,Algeciras,9957,27,1,Alternative,2010.0
+R401,Shenzhen,Algeciras,10487,29,2,Alternative,2060.0
+R402,Shenzhen,Barcelona,9467,25,1,Standard,1970.0
+R403,Shenzhen,Barcelona,9674,26,1,Alternative,2040.0
+R404,Shenzhen,Bremerhaven,11550,30,1,Standard,2500.0
+R405,Shenzhen,Bremerhaven,12022,33,1,Alternative,2520.0
+R406,Shenzhen,Bremerhaven,12073,33,2,Alternative,2410.0
+R407,Shenzhen,Gdansk,11890,32,1,Standard,2510.0
+R408,Shenzhen,Gdansk,12296,33,1,Alternative,2470.0
+R409,Shenzhen,Gdansk,13013,36,2,Alternative,2550.0
+R410,Shenzhen,Le Havre,11047,29,1,Standard,2390.0
+R411,Shenzhen,Le Havre,11503,31,1,Alternative,2340.0
+R412,Shenzhen,London Gateway,11154,29,1,Standard,2370.0
+R413,Shenzhen,London Gateway,11441,30,1,Alternative,2370.0
+R414,Shenzhen,Marseille,9262,25,1,Standard,1980.0
+R415,Shenzhen,Marseille,9525,26,1,Alternative,1990.0
+R416,Shenzhen,Piraeus,8082,21,1,Standard,1710.0
+R417,Shenzhen,Piraeus,8225,23,1,Alternative,1740.0
+R418,Shenzhen,Rotterdam,11239,30,1,Standard,2390.0
+R419,Shenzhen,Rotterdam,11594,30,1,Alternative,2390.0
+R420,Shenzhen,Rotterdam,12153,33,2,Alternative,2350.0
+R421,Shenzhen,Valencia,9496,25,1,Standard,2080.0
+R422,Shenzhen,Valencia,9775,27,1,Alternative,2010.0
+R423,Shenzhen,Valencia,9986,29,2,Alternative,1980.0
+R424,Singapore,Felixstowe,10660,29,1,Standard,2340.0
+R425,Singapore,Felixstowe,10947,29,1,Alternative,2190.0
+R426,Singapore,La Spezia,8532,24,1,Standard,1830.0
+R427,Singapore,La Spezia,8882,24,1,Alternative,1840.0
+R428,Singapore,La Spezia,8960,26,2,Alternative,1830.0
+R429,Singapore,Le Havre,10372,28,1,Standard,2230.0
+R430,Singapore,Le Havre,10657,28,1,Alternative,2240.0
+R431,Singapore,Zeebrugge,10603,29,1,Standard,2220.0
+R432,Singapore,Zeebrugge,10968,30,1,Alternative,2240.0
+R433,Singapore,Zeebrugge,11616,33,2,Alternative,2370.0
+R434,Tanjung Pelepas,Algeciras,9140,25,1,Standard,2000.0
+R435,Tanjung Pelepas,Algeciras,9416,25,1,Alternative,1970.0
+R436,Tanjung Pelepas,Algeciras,9975,28,2,Alternative,1960.0
+R437,Tanjung Pelepas,Gdansk,11290,30,1,Standard,2440.0
+R438,Tanjung Pelepas,Gdansk,11757,31,1,Alternative,2390.0
+R439,Tanjung Pelepas,Gioia Tauro,7960,21,1,Standard,1650.0
+R440,Tanjung Pelepas,Gioia Tauro,8249,23,1,Alternative,1660.0
+R441,Tanjung Pelepas,Gioia Tauro,8388,23,2,Alternative,1690.0
+R442,Tanjung Pelepas,La Spezia,8478,22,1,Standard,1800.0
+R443,Tanjung Pelepas,La Spezia,8752,24,1,Alternative,1790.0
+R444,Tanjung Pelepas,Lisbon,9582,26,1,Standard,2060.0
+R445,Tanjung Pelepas,Lisbon,9965,26,1,Alternative,2000.0
+R446,Tanjung Pelepas,London Gateway,10627,28,1,Standard,2320.0
+R447,Tanjung Pelepas,London Gateway,10932,29,1,Alternative,2300.0
+R448,Tanjung Pelepas,London Gateway,11369,32,2,Alternative,2310.0
+R449,Tanjung Pelepas,Naples,8079,22,1,Standard,1730.0
+R450,Tanjung Pelepas,Naples,8429,23,1,Alternative,1690.0
+R451,Tanjung Pelepas,Naples,8842,25,2,Alternative,1770.0
+R452,Tanjung Pelepas,Sines,9482,26,1,Standard,1970.0
+R453,Tanjung Pelepas,Sines,9918,26,1,Alternative,2030.0
+R454,Tanjung Pelepas,Sines,10006,29,2,Alternative,2020.0
+R455,Tanjung Pelepas,Trieste,8294,23,1,Standard,1770.0
+R456,Tanjung Pelepas,Trieste,8683,24,1,Alternative,1830.0
+R457,Tanjung Pelepas,Trieste,9078,25,2,Alternative,1800.0
+R458,Tuticorin,Felixstowe,8435,22,1,Standard,1820.0
+R459,Tuticorin,Felixstowe,8664,24,1,Alternative,1740.0
+R460,Tuticorin,Felixstowe,9307,26,2,Alternative,1850.0
+R461,Tuticorin,Gdansk,9127,25,1,Standard,1990.0
+R462,Tuticorin,Gdansk,9548,26,1,Alternative,1980.0
+R463,Tuticorin,Gdansk,9789,27,2,Alternative,1940.0
+R464,Tuticorin,Le Havre,8322,23,1,Standard,1740.0
+R465,Tuticorin,Le Havre,8493,23,1,Alternative,1700.0
+R466,Tuticorin,Le Havre,8670,25,2,Alternative,1770.0
+R467,Tuticorin,Valencia,6804,18,1,Standard,1480.0
+R468,Tuticorin,Valencia,7089,19,1,Alternative,1500.0
+R469,Visakhapatnam,Barcelona,7034,18,1,Standard,1550.0
+R470,Visakhapatnam,Barcelona,7285,20,1,Alternative,1470.0
+R471,Visakhapatnam,Barcelona,7571,22,2,Alternative,1510.0
+R472,Visakhapatnam,Felixstowe,8909,24,1,Standard,1890.0
+R473,Visakhapatnam,Felixstowe,9100,25,1,Alternative,1850.0
+R474,Visakhapatnam,Gdansk,9507,25,1,Standard,2080.0
+R475,Visakhapatnam,Gdansk,9931,27,1,Alternative,2110.0
+R476,Visakhapatnam,Gdansk,10265,28,2,Alternative,2020.0
+R477,Visakhapatnam,Genoa,6757,19,1,Standard,1430.0
+R478,Visakhapatnam,Genoa,7014,18,1,Alternative,1480.0
+R479,Visakhapatnam,Genoa,7152,21,2,Alternative,1430.0
+R480,Visakhapatnam,Le Havre,8596,24,1,Standard,1810.0
+R481,Visakhapatnam,Le Havre,8801,24,1,Alternative,1810.0
+R482,Visakhapatnam,Marseille,6836,18,1,Standard,1470.0
+R483,Visakhapatnam,Marseille,7015,19,1,Alternative,1490.0
+R484,Visakhapatnam,Marseille,7429,21,2,Alternative,1470.0
+R485,Visakhapatnam,Sines,7673,20,1,Standard,1640.0
+R486,Visakhapatnam,Sines,7895,22,1,Alternative,1630.0
+R487,Visakhapatnam,Sines,8183,23,2,Alternative,1640.0
+R488,Yokohama,Antwerp,12970,34,1,Standard,2770.0
+R489,Yokohama,Antwerp,13400,36,1,Alternative,2760.0
+R490,Yokohama,Bremerhaven,13141,35,1,Standard,2830.0
+R491,Yokohama,Bremerhaven,13660,37,1,Alternative,2830.0
+R492,Yokohama,Genoa,10778,29,1,Standard,2370.0
+R493,Yokohama,Genoa,11179,30,1,Alternative,2280.0
+R494,Yokohama,Genoa,11395,33,2,Alternative,2230.0
+R495,Yokohama,Gioia Tauro,10070,28,1,Standard,2120.0
+R496,Yokohama,Gioia Tauro,10458,28,1,Alternative,2200.0
+R497,Yokohama,Gioia Tauro,10743,29,2,Alternative,2150.0
+R498,Yokohama,Hamburg,13234,35,1,Standard,2860.0
+R499,Yokohama,Hamburg,13518,36,1,Alternative,2820.0
+R500,Yokohama,Hamburg,14048,38,2,Alternative,2720.0

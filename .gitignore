@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+venv/
+.env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Build and package outputs
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Logs
+*.log
+logs/
+
+# Databases and caches
+*.sqlite
+*.sqlite3
+*.db
+.cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test reports
+coverage/
+coverage.xml
+junit.xml
+
+# Docker
+*.pid
